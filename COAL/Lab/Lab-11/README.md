@@ -1,4 +1,4 @@
-# Lab 11 – String Processing and String Instructions
+# Lab 11 – String Handling Instructions
 
 This lab focuses on string manipulation and processing in Assembly Language using MASM and the Irvine32 library. It covers scanning strings, comparing strings, reversing character sequences, and counting character frequencies using string instructions, repetition prefixes, and memory addressing.
 
