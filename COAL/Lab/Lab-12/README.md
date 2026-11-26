@@ -1,4 +1,4 @@
-# Lab 12 – C++ and Assembly Language Integration
+# Lab 12 – Inline Assembly
 
 This lab focuses on integrating Assembly Language instructions with C++ programs using inline assembly. It covers passing function parameters, performing arithmetic operations through assembly instructions, returning calculated results, and implementing mathematical operations using Assembly Language within C++ functions.
 
