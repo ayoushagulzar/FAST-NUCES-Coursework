@@ -14,13 +14,13 @@ main PROC
 
     ; ---- Display characters that appear at least once ----
     mov  esi, OFFSET freqTable
-    mov  ecx, 256
+    mov  ecx, 256               ; cz we want to examine all 256 ASCII entries.
     mov  ebx, 0                 ; ebx = ASCII code (table index)
 L2:
     mov  eax, [esi + ebx*4]     ; frequency of this character
     cmp  eax, 0
-    je   skip
-    push eax
+    je   skip                   ;no need to print a char with zero freq
+    push eax                    ;preserves the freq
     mov  al, bl
     call WriteChar              
     mov  al, ' '
@@ -29,7 +29,7 @@ L2:
     call WriteChar
     mov  al, ' '
     call WriteChar
-    pop  eax
+    pop  eax                    ; restores saved freq
     call WriteDec               ; print count of char
     call Crlf
 skip:
@@ -48,9 +48,10 @@ Get_frequencies PROC USES eax esi edi, pString:PTR BYTE, pTable:PTR DWORD
 L1:
     mov  eax, 0                 ; clear upper bits of EAX
     lodsb                       ; AL = [ESI], ESI++
-    cmp  al, 0                
+    cmp  al, 0                  ; cmp al with null terminator             
     je   done
-    inc  DWORD PTR [edi + eax*4]   ; freqTable[AL]++
+    ; address = base + i * 4 (4 for dword , 2 for word)
+    inc  DWORD PTR [edi + eax*4]   ; freqTable[AL]++  
     jmp  L1
 
 done:
