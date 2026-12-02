@@ -30,7 +30,7 @@ Print:
     call WriteString
     call Crlf
 
-    call WaitMsg
+    call WaitMsg    ;predefined -- prints "Press any key to continue..."
     exit
 main ENDP
 
