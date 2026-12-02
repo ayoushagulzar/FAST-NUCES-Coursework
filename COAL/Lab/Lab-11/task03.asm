@@ -34,10 +34,8 @@ Print:
     exit
 main ENDP
 
-IsCompare PROC USES ecx esi edi, string1:PTR BYTE, string2:PTR BYTE
-    INVOKE Str_length, string1       
-    mov  ecx, eax
-    inc  ecx                         ; include the null byte
+IsCompare PROC USES ecx esi edi, string1:PTR BYTE, string2:PTR BYTE       
+    mov  ecx, lengthof string1 
 
     mov  esi, string1                
     mov  edi, string2                
