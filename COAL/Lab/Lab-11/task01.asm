@@ -27,7 +27,7 @@ Done:
 main ENDP
 
 Scan_String PROC USES ecx edi
-    INVOKE Str_length, ADDR Str1     
+    INVOKE Str_length, ADDR Str1  ;Str_length is already declared in the Irvine32 library   
     mov ecx, eax                    
     jecxz SS_NotFound
 
