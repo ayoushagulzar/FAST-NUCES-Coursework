@@ -23,7 +23,6 @@ NotFound:
     call WriteString
 Done:
     call Crlf
-    call WaitMsg
     exit
 main ENDP
 
