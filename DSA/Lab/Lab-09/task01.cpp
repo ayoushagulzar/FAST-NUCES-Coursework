@@ -89,6 +89,7 @@ int main()
 
     cout << "\n--- Binary Search Tree ---\n";
     display(rollNo);
+    destroy(rollNo);
 
     return 0;
 }
