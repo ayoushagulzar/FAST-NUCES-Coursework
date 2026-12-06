@@ -360,7 +360,6 @@ int main()
         displayBalanceFactors(root);
     }
 
-    // DELETION
     int deleteValues[] = {75, 65, 55};
 
     cout << "\n========== DELETION ==========\n";
@@ -375,7 +374,6 @@ int main()
         displayBalanceFactors(root);
     }
 
-    // FINAL TREE
     cout << "\n========== FINAL AVL TREE ==========\n";
 
     cout << "\nInorder Traversal: ";
