@@ -348,7 +348,6 @@ int main()
 
     int n = sizeof(values) / sizeof(values[0]);
 
-    // INSERTION
     cout << "========== INSERTION ==========\n";
 
     for (int i = 0; i < n; i++)
