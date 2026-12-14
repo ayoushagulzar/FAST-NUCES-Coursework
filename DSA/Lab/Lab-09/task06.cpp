@@ -85,7 +85,7 @@ Node *rightRotate(Node *root)
 
     updateHeight(root);
     updateHeight(newRoot);
-
+     
     return newRoot;
 }
 
@@ -100,7 +100,7 @@ Node *leftRotate(Node *root)
 
     updateHeight(root);
     updateHeight(newRoot);
-
+     
     return newRoot;
 }
 
@@ -128,31 +128,35 @@ Node *insert(Node *root, int value)
 
     int balanceFactor = getBalance(root);
 
-    // LL
-    if (balanceFactor > 1 && value < root->left->data)
-    {
-        return rightRotate(root);
-    }
-
-    // RR
-    if (balanceFactor < -1 && value > root->right->data)
-    {
-        return leftRotate(root);
-    }
-
-    // RL
-    if (balanceFactor < -1 && value < root->right->data)
-    {
-        root->right = rightRotate(root->right);
-        return leftRotate(root);
-    }
-
-    // LR
-    if (balanceFactor > 1 && value > root->left->data)
-    {
-        root->left = leftRotate(root->left);
-        return rightRotate(root);
-    }
+     // LL
+     if (balanceFactor > 1 && value < root->left->data)
+     {
+         cout << "LL Rotation performed at Node: " << root->data << endl;
+         return rightRotate(root);
+     }
+     
+     // RR
+     if (balanceFactor < -1 && value > root->right->data)
+     {
+         cout << "RR Rotation performed at Node: " << root->data << endl;
+         return leftRotate(root);
+     }
+     
+     // RL
+     if (balanceFactor < -1 && value < root->right->data)
+     {
+         cout << "RL Rotation performed at Node: " << root->data << endl;
+         root->right = rightRotate(root->right);
+         return leftRotate(root);
+     }
+     
+     // LR
+     if (balanceFactor > 1 && value > root->left->data)
+     {
+         cout << "LR Rotation performed at Node: " << root->data << endl;
+         root->left = leftRotate(root->left);
+         return rightRotate(root);
+     }
 
     return root;
 }
