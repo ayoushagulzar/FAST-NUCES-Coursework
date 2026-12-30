@@ -111,7 +111,6 @@ Programming-Fundamental/
 | | |
 |---|---|
 | **Course** | Programming Fundamentals |
-| **Institution** | FAST – National University of Computer and Emerging Sciences (FAST-NUCES) |
 | **Semester** | Fall 2025 – 1st Semester |
 
 ---
