@@ -223,6 +223,13 @@ Student *deleteStudent(Student *students, int *count)
     }
     (*count)--;
 
+    if (*count == 0)
+    {
+        free(students);
+        printf("Student deleted successfully!\n");
+        return NULL;
+    }
+
     Student *temp = (Student *)realloc(students, sizeof(Student) * (*count));
     if (temp)
         students = temp;

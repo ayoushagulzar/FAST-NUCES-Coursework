@@ -173,7 +173,8 @@ int main()
         printf("1. Input Employees' Record\n");
         printf("2. Display Employees' Record\n");
         printf("3. Search Employee\n");
-        printf("4. Exit\n");
+        printf("4. Highest Salary\n");
+        printf("5. Exit\n");
         printf("Enter your choice: ");
         scanf("%d", &choice);
 
@@ -189,6 +190,9 @@ int main()
             searchEmployee(employee, n_emp);
             break;
         case 4:
+            findHighestSalary(employee, n_emp);
+            break;
+        case 5:
             printf("Exiting the system!\n");
             return 0;
         default:
@@ -196,12 +200,12 @@ int main()
             break;
         }
 
-    } while (choice != 4);
+    } while (choice != 5);
 
     return 0;
 }
 
-// If the company later wants to give a 10% salary bonus to employees whose salary is below a certain 
+// If the company later wants to give a 10% salary bonus to employees whose salary is below a certain
 // threshold, we can add one more function in this program that updates salary values directly.
 // Since arrays in C are passed by reference, passing the employee structure array to a function
 // allows the function to access and modify the original data.
@@ -218,14 +222,3 @@ int main()
 
 //     printf("10%% bonus applied to all eligible employees.\n");
 // }
-
-
-
-
-
-	
-
-
-
-
-

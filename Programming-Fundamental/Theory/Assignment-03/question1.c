@@ -18,12 +18,18 @@ float calculateRepayment(float loan, float interestRate, int years, float yearly
     if (loan <= 0)
     {
         printf("Loan fully repaid!");
-        return 1;
+        return 0;
     }
     if (years == 0)
     {
         printf("No year remaining!");
-        return 1;
+        return 0;
+    }
+
+    if (yearlyInstallement >= loan)
+    {
+        printf("Year: %d | Remaining Loan: 0.00\nLoan fully repaid!\n", y);
+        return loan;
     }
 
     float remaining = (loan - yearlyInstallement) * (1 + interestRate);
