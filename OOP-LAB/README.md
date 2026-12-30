@@ -50,17 +50,17 @@ OOP-LAB/
 
 ## ✨ Highlights
 
-- ☕ Core Java programming
-- 🧱 Object-Oriented Programming concepts
-- 🏗️ Constructors & Object Lifecycle
-- 📦 Arrays & ArrayList
-- 🧬 Inheritance & Type Casting
-- 🔄 Polymorphism
-- 🎭 Abstract Classes & Interfaces
-- 🧩 Nested Classes & Containership
-- ⚠️ Exception Handling
-- 🧠 Generics
-- 📄 File Handling using Java I/O
+- Core Java programming
+- Object-Oriented Programming concepts
+- Constructors & Object Lifecycle
+- Arrays & ArrayList
+- Inheritance & Type Casting
+- Polymorphism
+- Abstract Classes & Interfaces
+- Nested Classes & Containership
+- Exception Handling
+- Generics
+- File Handling using Java I/O
 
 ---
 
