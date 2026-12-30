@@ -10,7 +10,7 @@ int main() {
 
     while (1) {
         // Read and print all characters that are NOT digits
-        if (scanf("%[^0-9]", string) == 1)
+        if (scanf("%99[^0-9\n]", string) == 1)
             printf("%s", string);
 
         // Read the next single character

@@ -24,9 +24,9 @@ void attendanceRecord(int attendance[4][5]){
 				printf("A ");	
 		}
 		float percent = (sum / 5.0) * 100;
-			printf("\nAttendance Percentage = %.2f%\n" , percent);
+			printf("\nAttendance Percentage = %.2f%%\n" , percent);
 		if(percent < 75){
-			printf("WARNING: Attendance below 75%. Please attend classes regularly!\n");
+			printf("WARNING: Attendance below 75%%. Please attend classes regularly!\n");
 		}
 	}
 }

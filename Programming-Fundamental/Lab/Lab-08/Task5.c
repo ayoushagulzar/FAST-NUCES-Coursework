@@ -8,7 +8,7 @@ int main() {
     printf("Enter a 2D array:\n");
     for (i = 0; i < 3; i++) { 
         for (j = 0; j < 4; j++) { 
-           scanf("%d ",&array[i][j]);
+           scanf("%d",&array[i][j]);
         } 
     } 
     printf("\nThe array is:\n");
