@@ -44,8 +44,8 @@ It includes laboratory exercises, theory assignments, and additional practice pr
 | Matrix Practice | Matrix Operations & Computations |
 | Structures | Structures & Record Management |
 | Dynamic Memory Allocation | Dynamic Arrays & Memory Management |
-| Lab Mid Preparation | Midterm Laboratory Practice |
-| Lab Final Preparation | Final Laboratory Practice |
+| Lab Mid Preparation | Midterm Exam Practice |
+| Lab Final Preparation | Final Lab Exam Practice |
 | Theory Mid-2 Preparation | Theory Examination Practice |
 
 ---
@@ -86,7 +86,7 @@ Programming-Fundamental/
     ├── matrix-practice/
     ├── string-and-array-practice/
     ├── structures/
-    └── thoery-mid-2-prep/
+    └── theory-mid-2-prep/
 ```
 ---
 
