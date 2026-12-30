@@ -57,20 +57,20 @@ Programming-Fundamental/
 
 ## ✨ Highlights
 
-- 💻 C Programming Fundamentals
-- 🧠 Problem Solving & Logical Thinking
-- 📊 Problem Analysis (PAC & IPO Charts)
-- 📝 Flowcharts & Pseudocode
-- 🔀 Decision Structures
-- 🔁 Iterative Structures (Loops)
-- 📦 Arrays & Multidimensional Arrays
-- 🧩 Functions & Modular Programming
-- 👉 Pointers
-- 🏗️ Structures
-- 🔄 Recursion
-- 💾 Dynamic Memory Allocation
-- 📄 File Handling
-- ⚙️ Bitwise Operations
+- C Programming Fundamentals
+- Problem Solving & Logical Thinking
+- Problem Analysis (PAC & IPO Charts)
+- Flowcharts & Pseudocode
+- Decision Structures
+- Iterative Structures (Loops)
+- Arrays & Multidimensional Arrays
+- Functions & Modular Programming
+- Pointers
+- Structures
+- Recursion
+- Dynamic Memory Allocation
+- File Handling
+- Bitwise Operations
 
 ---
 
