@@ -10,17 +10,17 @@ Each lab focuses on a specific Java concept through practical programming exerci
 
 | Lab | Topics Covered |
 |:---:|----------------|
-| **Lab 01** | Java Basics & Classes |
-| **Lab 02** | Operators, Control Structures, Loops & Math Library Functions |
-| **Lab 03** | Classes & Objects |
-| **Lab 04** | Constructors & Garbage Collection |
-| **Lab 05** | Arrays, ArrayList & Static Keyword |
-| **Lab 06** | Type Casting & Inheritance |
-| **Lab 07** | Polymorphism, Method Overloading & Method Overriding |
-| **Lab 08** | Abstract Classes & Interfaces |
-| **Lab 09** | Containership & Nested Classes |
-| **Lab 10** | Exception Handling |
-| **Lab 11** | Generics & File Handling |
+| [**Lab 01**](Lab-01) | Java Basics & Classes |
+| [**Lab 02**](Lab-02) | Operators, Control Structures, Loops & Math Library Functions |
+| [**Lab 03**](Lab-03) | Classes & Objects |
+| [**Lab 04**](Lab-04) | Constructors & Garbage Collection |
+| [**Lab 05**](Lab-05) | Arrays, ArrayList & Static Keyword |
+| [**Lab 06**](Lab-06) | Type Casting & Inheritance |
+| [**Lab 07**](Lab-07) | Polymorphism, Method Overloading & Method Overriding |
+| [**Lab 08**](Lab-08) | Abstract Classes & Interfaces |
+| [**Lab 09**](Lab-09) | Containership & Nested Classes |
+| [**Lab 10**](Lab-10) | Exception Handling |
+| [**Lab 11**](Lab-11) | Generics & File Handling |
 
 ---
 
@@ -48,22 +48,6 @@ OOP-LAB/
 
 ---
 
-## ✨ Highlights
-
-- Core Java programming
-- Object-Oriented Programming concepts
-- Constructors & Object Lifecycle
-- Arrays & ArrayList
-- Inheritance & Type Casting
-- Polymorphism
-- Abstract Classes & Interfaces
-- Nested Classes & Containership
-- Exception Handling
-- Generics
-- File Handling using Java I/O
-
----
-
 ## 📝 Notes
 
 - Every task is implemented in a separate Java source file.
@@ -88,7 +72,6 @@ OOP-LAB/
 | **Course** | Object-Oriented Programming Lab |
 | **Institution** | FAST – National University of Computer and Emerging Sciences (FAST-NUCES) |
 | **Semester** | Spring 2026 – 2nd Semester |
-| **Instructor** | Miss Kinza Mushtaq |
 
 ---
 
