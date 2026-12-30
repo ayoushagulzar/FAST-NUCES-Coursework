@@ -1,6 +1,6 @@
 /*
   Question 02: Supermarket Inventory & Billing System
- 
+
   Description:
   Develop a menu-driven supermarket management system that stores customer
   information, manages inventory, processes purchases, generates invoices,
@@ -50,25 +50,28 @@ void updateInventory_addItemtoCart()
             printf("Enter the product code (1-4): ");
             scanf("%d", &selectcode);
 
-            if (selectcode >= 1 && selectcode <= 4)
+            if (purchaseQuantity > 0 && purchaseQuantity <= quantity[selectcode - 1])
             {
-                printf("Enter the quantity: ");
-                scanf("%d", &purchaseQuantity);
-
-                if (purchaseQuantity <= quantity[selectcode - 1])
+                if (selectcode >= 1 && selectcode <= 4)
                 {
-                    quantity[selectcode - 1] -= purchaseQuantity;
-                    purchased[selectcode - 1] += purchaseQuantity;
-                    printf("Added to cart successfully!\n");
+                    printf("Enter the quantity: ");
+                    scanf("%d", &purchaseQuantity);
+
+                    if (purchaseQuantity <= quantity[selectcode - 1])
+                    {
+                        quantity[selectcode - 1] -= purchaseQuantity;
+                        purchased[selectcode - 1] += purchaseQuantity;
+                        printf("Added to cart successfully!\n");
+                    }
+                    else
+                    {
+                        printf("Out of stock!\n");
+                    }
                 }
                 else
                 {
-                    printf("Out of stock!\n");
+                    printf("Invalid product code!\n");
                 }
-            }
-            else
-            {
-                printf("Invalid product code!\n");
             }
         }
         else if (choice == 'n' || choice == 'N')
