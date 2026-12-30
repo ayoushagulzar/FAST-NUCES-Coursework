@@ -20,7 +20,7 @@ int main()
 
     scanf("%d", &num);
 
-    if (num >= 0 && num <= 9)
+    while (num >= 0 && num <= 9)
     {
         if (num == 0)
             count_0++;
