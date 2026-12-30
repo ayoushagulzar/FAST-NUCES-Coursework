@@ -2,13 +2,13 @@
 
 This directory contains my Programming Fundamentals coursework completed during my BS Software Engineering program at **FAST – National University of Computer and Emerging Sciences (FAST-NUCES)**.
 
-It includes laboratory exercises and theory assignments that establish the foundation of programming using the **C programming language**. Each lab and assignment directory contains its own dedicated README describing the covered concepts, objectives, and implemented tasks.
+It includes laboratory exercises, theory assignments, and additional practice problems covering fundamental and intermediate programming concepts. Each lab and assignment directory contains its own dedicated README describing the covered concepts, objectives, and implemented tasks.
 
 ---
 
 ## 📚 Directory Overview
 
-### 🧪 Lab
+### Lab
 
 | Lab | Topics Covered |
 |-----|----------------|
@@ -24,7 +24,7 @@ It includes laboratory exercises and theory assignments that establish the found
 | Lab 10–11 | Recursion, Structures & File Handling |
 | Lab 12 | Dynamic Memory Allocation |
 
-### 📖 Theory
+### Theory
 
 | Assignment | Topics Covered |
 |------------|----------------|
@@ -32,46 +32,62 @@ It includes laboratory exercises and theory assignments that establish the found
 | Assignment 02 | Arrays, Functions & Bitwise Operations |
 | Assignment 03 | Recursion, Structures, Pointers & File Handling |
 
+### Practice Questions
+
+| Directory | Topics Covered |
+|---|---|
+| Control Structures| Conditional Statements & Decision Making |
+| Loops | Iterative Programming |
+| Loops & 1D Arrays| Loops, Arrays & String Processing |
+| 2D Arrays & Functions | Matrix Operations & Modular Programming |
+| String & Array Practice | String Manipulation & Array Processing |
+| Matrix Practice | Matrix Operations & Computations |
+| Structures | Structures & Record Management |
+| Dynamic Memory Allocation | Dynamic Arrays & Memory Management |
+| Lab Mid Preparation | Midterm Laboratory Practice |
+| Lab Final Preparation | Final Laboratory Practice |
+| Theory Mid-2 Preparation | Theory Examination Practice |
+
 ---
 
 ## 📂 Directory Structure
 
 ```text
 Programming-Fundamental/
-├── .gitignore
+│
 ├── README.md
+├── .gitignore
+│
 ├── Lab/
-│   ├── README.md
-│   ├── Lab-01/
-│   ├── Lab-02/
-│   ├── ...
+│   ├── Lab-03/
+│   ├── Lab-04/
+│   ├── Lab-05/
+│   ├── Lab-06/
+│   ├── Lab-07/
+│   ├── Lab-08/
+│   ├── Lab-09/
+│   ├── Lab-10-11/
 │   └── Lab-12/
-└── Theory/
-    ├── README.md
-    ├── Assignment-01/
-    ├── Assignment-02/
-    └── Assignment-03/
+│
+├── Theory/
+│   ├── README.md
+│   ├── Assignment-01/
+│   ├── Assignment-02/
+│   └── Assignment-03/
+│
+└── practice-questions/
+    ├── 2d-arrays-and-functions/
+    ├── control-structures/
+    ├── dynamic-memory-allocation/
+    ├── lab-final-prep/
+    ├── lab-mid-prep/
+    ├── loops-and-1d-arrays/
+    ├── loops/
+    ├── matrix-practice/
+    ├── string-and-array-practice/
+    ├── structures/
+    └── thoery-mid-2-prep/
 ```
-
----
-
-## ✨ Highlights
-
-- C Programming Fundamentals
-- Problem Solving & Logical Thinking
-- Problem Analysis (PAC & IPO Charts)
-- Flowcharts & Pseudocode
-- Decision Structures
-- Iterative Structures (Loops)
-- Arrays & Multidimensional Arrays
-- Functions & Modular Programming
-- Pointers
-- Structures
-- Recursion
-- Dynamic Memory Allocation
-- File Handling
-- Bitwise Operations
-
 ---
 
 ## 📝 Notes
@@ -99,8 +115,6 @@ Programming-Fundamental/
 | **Course** | Programming Fundamentals |
 | **Institution** | FAST – National University of Computer and Emerging Sciences (FAST-NUCES) |
 | **Semester** | Fall 2025 – 1st Semester |
-| **Lab Instructor** | *Miss Ravia Ejaz* |
-| **Theory Instructor** | *Miss Fizza Mansoor* |
 
 ---
 
